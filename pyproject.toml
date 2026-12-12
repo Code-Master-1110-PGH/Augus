@@ -83,7 +83,7 @@ Repository = "https://github.com/Code-Master-1110-PGH/Augus.git"
 Changelog = "https://github.com/Code-Master-1110-PGH/Augus/blob/main/CHANGELOG.md"
 
 [tool.setuptools]
-packages = ["app"]
+packages = ["app", "augus"]
 
 [tool.black]
 line-length = 100
@@ -136,6 +136,7 @@ ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 python_files = ["test_*.py", "*_test.py"]
 addopts = "-v --strict-markers"
 asyncio_mode = "auto"
